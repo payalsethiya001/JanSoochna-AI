@@ -166,3 +166,37 @@ complaintLocationBtn.addEventListener("click", function () {
         }
     );
 });
+// ==================================
+// 3. SMART ROUTE MAP
+// ==================================
+
+const mapElement = document.getElementById("map");
+
+if (mapElement && window.L) {
+    const map = L.map("map").setView([22.7196, 75.8577], 12);
+
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+        attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
+
+    L.marker([22.7196, 75.8577])
+        .addTo(map)
+        .bindPopup("Indore, Madhya Pradesh")
+        .openPopup();
+
+    const routeBtn = document.getElementById("routeBtn");
+    const startLocation = document.getElementById("startLocation");
+    const destination = document.getElementById("destination");
+    const routeResult = document.getElementById("routeResult");
+
+    routeBtn.addEventListener("click", function () {
+        if (!startLocation.value.trim() || !destination.value.trim()) {
+            routeResult.innerText =
+                "Please enter both starting location and destination.";
+            return;
+        }
+
+        routeResult.innerText =
+            "Demo mode: Route locations received. Live route calculation is not connected yet.";
+    });
+}
