@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JanSoochna AI | Smart Governance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">JanSoochna <span>AI</span></div>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#complaints">Complaints</a>
+            <a href="#routes">Smart Routes</a>
+        </nav>
+
+        <button class="profile-btn">Admin Portal</button>
+    </header>
+
+    <main>
+
+        <section class="hero" id="dashboard">
+            <div>
+                <p class="tagline">AI POWERED SMART GOVERNANCE</p>
+
+                <h1>Understand Problems.<br>
+                    Prevent Them.</h1>
+
+                <p class="hero-text">
+                    Intelligent grievance analysis and smart
+                    road advisory for better public services.
+                </p>
+
+                <a href="#complaints" class="primary-btn">
+                    Analyze Complaints
+                </a>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <p>Total Complaints</p>
+                <h2 id="totalComplaints">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Repeat Complaints</p>
+                <h2 id="repeatComplaints">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Active Road Alerts</p>
+                <h2 id="roadAlerts">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Root Causes Identified</p>
+                <h2 id="rootCauses">0</h2>
+            </div>
+        </section>
+
+        <section class="section" id="complaints">
+
+            <div class="section-heading">
+                <p class="tagline">INTELLIGENT ANALYSIS</p>
+                <h2>Grievance Intelligence</h2>
+                <p>Analyze complaints and discover possible root causes.</p>
+            </div>
+
+            <div class="panel">
+    <label for="complaint">
+        Enter your complaint
+    </label>
+
+    <textarea
+        id="complaint"
+        placeholder="Describe your problem in Hindi or English..."
+    ></textarea>
+
+    <!-- Voice Complaint -->
+    <div class="input-options">
+        <button type="button" id="voiceBtn" class="secondary-btn">
+            🎤 Speak Complaint
+        </button>
+        <span id="voiceStatus">Click to speak</span>
+    </div>
+
+    <!-- Photo Upload -->
+    <label for="complaintPhoto">
+        Upload Problem Photo
+    </label>
+
+    <input
+        type="file"
+        id="complaintPhoto"
+        accept="image/*"
+        capture="environment"
+    >
+
+    <div id="photoPreview"></div>
+
+    <!-- Location -->
+    <label for="complaintLocation">
+        Problem Location
+    </label>
+
+    <input
+        type="text"
+        id="complaintLocation"
+        placeholder="Enter area, road or landmark..."
+    >
+
+    <button type="button" id="complaintLocationBtn" class="secondary-btn">
+        📍 Use My Current Location
+    </button>
+
+    <!-- AI Analysis -->
+    <button id="analyzeBtn" class="primary-btn">
+        Analyze with AI
+    </button>
+
+    <div id="analysisResult" class="result">
+        Your AI analysis will appear here.
+    </div>
+</div>
+                <div id="analysisResult" class="result">
+                    Your AI analysis will appear here.
+                </div>
+            </div>
+
+        </section>
+
+        <section class="section" id="routes">
+
+            <div class="section-heading">
+                <p class="tagline">SMART MOBILITY</p>
+                <h2>Smart Route Advisory</h2>
+                <p>Find practical routes and get roadwork warnings.</p>
+            </div>
+
+            <div class="panel">
+
+                <label for="startLocation">Your Location</label>
+
+                <input
+                    type="text"
+                    id="startLocation"
+                    placeholder="Enter starting location"
+                >
+
+                <button id="locationBtn" class="secondary-btn">
+                    Use My Current Location
+                </button>
+
+                <label for="destination">Destination</label>
+
+                <input
+                    type="text"
+                    id="destination"
+                    placeholder="Enter destination"
+                >
+
+                <button id="routeBtn" class="primary-btn">
+                    Find Best Route
+                </button>
+
+                <div id="routeResult" class="result">
+                    Your route information will appear here.
+                </div>
+
+                <div id="map">
+                    Map will appear here.
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <p class="tagline">PREVENTION FIRST</p>
+                <h2>How JanSoochna AI Works</h2>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>01. Detect</h3>
+                    <p>Understand complaints using AI.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>02. Connect</h3>
+                    <p>Identify duplicate and recurring issues.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>03. Investigate</h3>
+                    <p>Discover possible common root causes.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>04. Prevent</h3>
+                    <p>Recommend preventive actions.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>JanSoochna AI</h3>
+        <p>Technology for better public services.</p>
+        <p>AI-assisted decision support. Human verification required.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
