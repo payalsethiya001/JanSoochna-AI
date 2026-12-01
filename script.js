@@ -90,15 +90,20 @@ if (SpeechRecognition) {
     recognition.interimResults = false;
 
     voiceBtn.addEventListener("click", function () {
+        voiceBtn.disabled = true;
         voiceStatus.innerText = "Listening... Speak now";
-        recognition.start();
+
+        try {
+            recognition.start();
+        } catch (error) {
+            voiceBtn.disabled = false;
+            voiceStatus.innerText = "Please try again.";
+        }
     });
 
     recognition.onresult = function (event) {
         const spokenText = event.results[0][0].transcript;
-
-        const complaintInput =
-            document.getElementById("complaint");
+        const complaintInput = document.getElementById("complaint");
 
         complaintInput.value +=
             (complaintInput.value ? " " : "") + spokenText;
@@ -107,17 +112,12 @@ if (SpeechRecognition) {
     };
 
     recognition.onerror = function (event) {
-        voiceStatus.innerText =
-            "Voice error: " + event.error;
+        voiceStatus.innerText = "Voice error: " + event.error;
     };
 
     recognition.onend = function () {
         voiceBtn.disabled = false;
     };
-
-    voiceBtn.addEventListener("click", function () {
-        voiceBtn.disabled = true;
-    });
 
 } else {
     voiceBtn.disabled = true;
