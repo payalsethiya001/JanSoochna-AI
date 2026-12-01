@@ -85,7 +85,7 @@ const SpeechRecognition =
 if (SpeechRecognition) {
     const recognition = new SpeechRecognition();
 
-    recognition.lang = "hi-IN";
+    recognition.lang = "en-IN";
     recognition.continuous = false;
     recognition.interimResults = false;
 
